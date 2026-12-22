@@ -3,7 +3,7 @@
 <div align="center">
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+(UNIFRAN)+%7C+M%C3%A9dia+8.44;Estagi%C3%A1rio+de+TI+(PROATI)+%7C+Suporte+T%C3%A9cnico+%26+Dados;Python+%E2%80%A2+SQL+%E2%80%A2+JavaScript%2FTypeScript+%E2%80%A2+Ingl%C3%AAs+Avan%C3%A7ado" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+(UNIFRAN)+%7C+M%C3%A9dia+8.44;Estagi%C3%A1rio+de+TI+(PROATI)+%7C+Suporte+T%C3%A9cnico+%26+Dados;Python+%E2%80%A2+JavaScript+%E2%80%A2+HTML%2FCSS+%E2%80%A2+Ingl%C3%AAs+Avan%C3%A7ado" alt="Typing SVG" />
   </a>
 
   <br/><br/>
@@ -43,9 +43,7 @@ Atualmente atuo como **Estagiário de TI (PROATI)** na Secretaria da Educação 
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,java,elixir,html,css,react,nextjs,bootstrap,nodejs&theme=dark" alt="Linguagens e Frameworks" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,mysql,postgres,vscode,postman&theme=dark" alt="Ferramentas e Banco de Dados" />
+  <img src="https://skillicons.dev/icons?i=python,javascript,html,css,react,bootstrap,git,github,linux,vscode&theme=dark" alt="Tecnologias e Ferramentas" />
 
 </div>
 
@@ -55,10 +53,10 @@ Atualmente atuo como **Estagiário de TI (PROATI)** na Secretaria da Educação 
 <summary><b>🔍 Detalhes por Categoria</b></summary>
 <br/>
 
-* **Linguagens:** Python, JavaScript (ES6+), TypeScript, Java, Elixir, HTML5, CSS3, SQL.
-* **Dados & IA:** Pandas, GeoPandas, Shapely, Scikit-learn (DBSCAN, K-Means), ETL (*Pipes and Filters*), Leaflet, Chart.js.
-* **Front-End & Back-End:** React, Next.js, Node.js, Plug/Cowboy (Elixir), APIs REST, Bootstrap, Design Responsivo.
-* **Suporte, Ferramentas & Boas Práticas:** Zendesk, Git, GitHub, Linux, VS Code, Metodologias Ágeis, Clean Code.
+* **Linguagens:** Python, JavaScript (ES6+), HTML5, CSS3.
+* **Dados & Visualização:** Pandas, GeoPandas, Shapely, Scikit-learn (DBSCAN, K-Means), ETL (*Pipes and Filters*), Leaflet, Chart.js.
+* **Front-End:** React, Bootstrap, CSS Grid, Flexbox, Design Responsivo.
+* **Suporte & Ferramentas:** Zendesk, Git, GitHub, Linux, VS Code, Metodologias Ágeis, Clean Code.
 
 </details>
 
@@ -76,27 +74,6 @@ Atualmente atuo como **Estagiário de TI (PROATI)** na Secretaria da Educação 
       <p align="center">
         <a href="https://ematsant.github.io/tcc-mapa-acidentes/"><b>🌐 Demo Online</b></a> •
         <a href="https://github.com/ematsant/tcc-mapa-acidentes"><b>💻 Código</b></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🗳️ Simulador de Urna Eletrônica</h3>
-      <p align="center">
-        Aplicação web interativa desenvolvida em <b>TypeScript</b> e <b>Next.js</b> simulando o fluxo de votação, validação de candidatos e apuração de resultados.
-      </p>
-      <p align="center">
-        <a href="https://simulador-urna-eletronica.vercel.app"><b>🌐 Demo Online</b></a> •
-        <a href="https://github.com/ematsant/simulador-urna-eletronica"><b>💻 Código</b></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">⚗️ API Paradigmas (Elixir)</h3>
-      <p align="center">
-        API REST <i>Todo List</i> implementada em <b>Elixir</b> (Plug/Cowboy) sob o paradigma funcional, utilizando Actor Model, funções puras, testes unitários e frontend integrado.
-      </p>
-      <p align="center">
-        <a href="https://github.com/ematsant/api-paradigmas"><b>💻 Código</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
