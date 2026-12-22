@@ -32,7 +32,7 @@ Graduando em **Ciência da Computação** pela **Universidade de Franca (UNIFRAN
 Atualmente atuo como **Estagiário de TI (PROATI)** na Secretaria da Educação do Estado de São Paulo, somando prática em suporte técnico-operacional, orientação a usuários e monitoramento de demandas à minha experiência anterior em **MagaluPay**, **Magazine Luiza** e **Blackout Monitoramento** (Ouvidoria, Zendesk, atendimento N1 e análise de dados).
 
 * 🎓 **Graduação:** Bacharelado em Ciência da Computação — UNIFRAN (*previsão: jul/2027*)
-* 🔬 **TCC (notas 10,0 e 9,5):** Mineração de Dados Espaciais com **DBSCAN**, auditoria algorítmica e plataforma **Web GIS** interativa
+* 🔬 **TCC (nota 9,5):** Mineração de Dados Espaciais com **DBSCAN**, auditoria algorítmica e plataforma **Web GIS** interativa
 * 🎯 **Áreas de Interesse:** Suporte Técnico / Análise de Sistemas, Análise de Dados e Desenvolvimento Júnior/Estágio
 * 🌐 **Idiomas:** Português (nativo) | Inglês (avançado)
 * 📍 **Localização:** Franca – SP, Brasil
@@ -97,10 +97,9 @@ Atualmente atuo como **Estagiário de TI (PROATI)** na Secretaria da Educação 
 
 | Disciplina / Atividade | Média |
 | :--- | :---: |
-| Trabalho de Graduação Interdisciplinar I (TCC) | **10.0** |
 | Compiladores e Interpretadores | **10.0** |
 | Tendências em Ciência da Computação | **10.0** |
-| Trabalho de Graduação Interdisciplinar II (TCC) | **9.5** |
+| Trabalho de Conclusão de Curso (TCC) | **9.5** |
 | Engenharia de Software | **9.5** |
 | Qualidade de Software | **9.5** |
 | Computação em Nuvem | **9.5** |
